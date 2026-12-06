@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "barisclient",
+  "version": "${version}",
+  "name": "Baris Client",
+  "description": "Keystrokes HUD + FPS defaults. Sodium compatible.",
+  "authors": ["Baris"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["tr.baris.client.BarisClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "sodium": "*"
+  }
+}
