@@ -14,8 +14,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.12
-      - run: gradle build
+      - name: Build with Gradle
+        run: gradle build
       - uses: actions/upload-artifact@v4
         with:
           name: barisclient-jar
           path: build/libs/barisclient-*[0-9].jar
+          
